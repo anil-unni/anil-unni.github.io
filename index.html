@@ -4,95 +4,88 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Anil Unni — Solutions Consultant &amp; ERP Engineer</title>
-  <meta name="description" content="Anil Unni is a solutions consultant and ERP engineer in Mumbai, designing systems that make operations run cleaner." />
+  <meta name="description" content="Anil Unni is a solutions consultant and ERP engineer in Mumbai who makes business operations flow." />
   <link rel="canonical" href="https://anil-unni.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Anil Unni — Solutions Consultant &amp; ERP Engineer" />
-  <meta property="og:description" content="Designing systems that make operations run cleaner." />
+  <meta property="og:description" content="I make operations flow: ERP architecture, process design and integrations." />
   <meta property="og:url" content="https://anil-unni.github.io/" />
-  <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#eeebe5" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#11110f" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Anil Unni","url":"https://anil-unni.github.io/","jobTitle":"Solutions Consultant","email":"mailto:anilunni@outlook.com","telephone":"+918891534155","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"sameAs":["https://github.com/anil-unni","https://linkedin.com/in/anilunni","https://instagram.com/anilunni_","https://twitter.com/anilunni123"]}
   </script>
 </head>
 <body>
-  <canvas id="field" aria-hidden="true"></canvas>
-  <div class="glow" aria-hidden="true"></div>
-
-  <div class="stage">
-    <header class="top fx">
-      <a class="brand" href="./" aria-label="Anil Unni — home"><span class="brand-mark">AU</span>Anil Unni</a>
-      <div class="top-right">
-        <span class="mono clock-wrap">Mumbai · <span data-clock>IST</span></span>
-        <span class="status"><span class="dot" aria-hidden="true"></span><span class="long">Available for new projects</span><span class="short">Available</span></span>
+  <div class="frame">
+    <header class="bar fx">
+      <div class="left">
+        <a class="name" href="./">Anil Unni</a>
+        <span class="mono hide-sm">Solutions Consultant / ERP Engineer</span>
+      </div>
+      <div class="right">
+        <span class="mono hide-md">Mumbai <span data-clock>--:--</span> IST</span>
+        <span class="mono live"><i aria-hidden="true"></i>Taking projects</span>
       </div>
     </header>
 
-    <main class="hero">
-      <p class="eyebrow mono fx d1">Solutions Consultant · ERP Engineer</p>
-      <h1>
-        <span class="line"><span>I build systems</span></span>
-        <span class="line"><span>that make operations</span></span>
-        <span class="line"><span><span class="rotator" aria-live="polite"><i class="on">run cleaner.</i><i>scale calmly.</i><i>talk to each other.</i><i>just work.</i></span></span></span>
-      </h1>
-      <p class="lede fx d2">ERP architecture, process design and integrations for businesses that have outgrown spreadsheets and workarounds.</p>
-      <div class="actions fx d3">
-        <button class="btn btn-primary" type="button" data-open>Write to me
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </button>
-        <button class="btn" type="button" data-copy="anilunni@outlook.com">anilunni@outlook.com</button>
-      </div>
+    <main class="main">
+      <section class="copy">
+        <h1 aria-label="I make operations flow.">
+          <span class="row"><span>I make</span></span>
+          <span class="row"><span>operations</span></span>
+          <span class="row"><span><em>flow.</em></span></span>
+        </h1>
+        <p class="lede fx d1">ERP architecture, process design and integrations, so stock, money and people move through a business <b>without friction</b>.</p>
+        <ul class="reach fx d2">
+          <li><button type="button" class="primary" data-open><span class="k">Write</span><span class="v">Start a conversation</span><span class="go">Open →</span></button></li>
+          <li><button type="button" data-copy="anilunni@outlook.com"><span class="k">Email</span><span class="v">anilunni@outlook.com</span><span class="go">Copy</span></button></li>
+          <li><a href="tel:+918891534155"><span class="k">Call</span><span class="v">+91 88915 34155</span><span class="go">Dial ↗</span></a></li>
+        </ul>
+      </section>
+
+      <figure class="map" aria-label="Animated diagram of business systems connected through Anil">
+        <svg id="map" viewBox="0 0 640 520" role="img" aria-hidden="true"></svg>
+        <figcaption class="caption mono">
+          <span class="desc" id="map-desc">Hover a module</span>
+          <span>Routed <span id="routed">0</span></span>
+        </figcaption>
+      </figure>
     </main>
 
-    <footer class="bottom fx d4">
-      <ul class="stats">
-        <li class="stat"><b data-count="200" data-suffix="+">0</b><span>SOPs digitised</span></li>
-        <li class="stat"><b data-count="40" data-suffix="+">0</b><span>system connectors</span></li>
-        <li class="stat"><b data-count="0" data-suffix="">0</b><span>data lost in recovery</span></li>
+    <footer class="foot fx d3">
+      <ul class="facts mono">
+        <li><b>200+</b> SOPs digitised</li>
+        <li><b>40+</b> connectors</li>
+        <li class="hide-md"><b>0</b> data lost</li>
       </ul>
-      <ul class="links">
-        <li><a href="https://linkedin.com/in/anilunni" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-        <li><a href="https://github.com/anil-unni" target="_blank" rel="noopener">GitHub ↗</a></li>
-        <li><a href="https://instagram.com/anilunni_" target="_blank" rel="noopener">Instagram ↗</a></li>
-        <li><a href="https://twitter.com/anilunni123" target="_blank" rel="noopener">X ↗</a></li>
+      <ul class="social mono">
+        <li><a href="https://linkedin.com/in/anilunni" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/anil-unni" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://instagram.com/anilunni_" target="_blank" rel="noopener">Instagram</a></li>
+        <li class="hide-sm"><a href="https://twitter.com/anilunni123" target="_blank" rel="noopener">X</a></li>
       </ul>
     </footer>
   </div>
 
-  <!-- Contact -->
   <div class="scrim" data-close></div>
   <aside class="sheet" id="contact" role="dialog" aria-modal="true" aria-labelledby="contact-title">
     <div class="sheet-head">
       <span class="mono">Contact</span>
-      <button class="close" type="button" data-close aria-label="Close">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-      </button>
+      <button class="close" type="button" data-close>Close ✕</button>
     </div>
     <div class="sheet-body">
       <div>
-        <h2 id="contact-title">Let's talk about what you're building.</h2>
-        <p class="sub">Usually replies within 24 hours.</p>
+        <h2 id="contact-title">Tell me what's <em>stuck.</em></h2>
+        <p class="sub">A short note is plenty. I usually reply within 24 hours.</p>
       </div>
-
-      <ul class="channels">
-        <li class="channel">
-          <div><div class="k">Email</div><a class="v" href="mailto:anilunni@outlook.com">anilunni@outlook.com</a></div>
-          <button class="chip" type="button" data-copy="anilunni@outlook.com">Copy</button>
-        </li>
-        <li class="channel">
-          <div><div class="k">Phone / WhatsApp</div><a class="v" href="tel:+918891534155">+91 88915 34155</a></div>
-          <button class="chip" type="button" data-copy="+91 88915 34155">Copy</button>
-        </li>
-      </ul>
-
       <form id="contact-form" class="form" novalidate>
-        <div class="row">
+        <div class="row2">
           <div class="field">
             <label for="name">Name</label>
             <input id="name" name="name" type="text" autocomplete="name" required />
@@ -116,13 +109,11 @@
         </div>
         <div class="field">
           <label for="message">Message</label>
-          <textarea id="message" name="message" placeholder="What are you working on, and where are you stuck?" required></textarea>
+          <textarea id="message" name="message" placeholder="What are you working on, and where does it break?" required></textarea>
           <span class="err" aria-live="polite"></span>
         </div>
-        <button class="btn btn-primary" type="submit">Send message
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </button>
-        <p class="note">Opens your email app with the message ready to send.</p>
+        <button class="send" type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="note">Opens your email app with the message ready. Or write directly to anilunni@outlook.com</p>
       </form>
     </div>
   </aside>
