@@ -10,65 +10,90 @@
   <meta property="og:title" content="Anil Unni — Solutions Consultant &amp; ERP Engineer" />
   <meta property="og:description" content="I make operations flow: ERP architecture, process design and integrations." />
   <meta property="og:url" content="https://anil-unni.github.io/" />
-  <meta name="theme-color" content="#eeebe5" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#11110f" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#efebe4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
+  <script>try{if(sessionStorage.getItem("au-intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("skip")}catch(e){}</script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Anil Unni","url":"https://anil-unni.github.io/","jobTitle":"Solutions Consultant","email":"mailto:anilunni@outlook.com","telephone":"+918891534155","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"sameAs":["https://github.com/anil-unni","https://linkedin.com/in/anilunni","https://instagram.com/anilunni_","https://twitter.com/anilunni123"]}
   </script>
 </head>
 <body>
+  <div class="loader" aria-hidden="true">
+    <div class="who"><span>Anil Unni<em>.</em></span></div>
+    <div class="meta">
+      <span class="mono">Solutions Consultant<br />ERP Engineer — Mumbai</span>
+      <span class="count" id="count">000</span>
+    </div>
+    <span class="bar-line" id="bar-line"></span>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
   <div class="frame">
     <header class="bar fx">
       <div class="left">
-        <a class="name" href="./">Anil Unni</a>
-        <span class="mono hide-sm">Solutions Consultant / ERP Engineer</span>
+        <a class="name" href="./"><span class="mk" aria-hidden="true"></span>Anil Unni</a>
+        <span class="mono hide-sm" data-scramble>Solutions Consultant / ERP Engineer</span>
       </div>
       <div class="right">
         <span class="mono hide-md">Mumbai <span data-clock>--:--</span> IST</span>
-        <span class="mono live"><i aria-hidden="true"></i>Taking projects</span>
+        <span class="mono live hide-sm"><i aria-hidden="true"></i>Taking projects</span>
+        <button class="pill" type="button" data-open data-magnetic>Let's talk
+          <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
       </div>
     </header>
 
     <main class="main">
       <section class="copy">
+        <div class="index mono fx d1"><span>(01)</span><span class="rule"></span><span data-scramble>Operations, engineered</span></div>
         <h1 aria-label="I make operations flow.">
           <span class="row"><span>I make</span></span>
           <span class="row"><span>operations</span></span>
           <span class="row"><span><em>flow.</em></span></span>
         </h1>
-        <p class="lede fx d1">ERP architecture, process design and integrations, so stock, money and people move through a business <b>without friction</b>.</p>
-        <ul class="reach fx d2">
-          <li><button type="button" class="primary" data-open><span class="k">Write</span><span class="v">Start a conversation</span><span class="go">Open →</span></button></li>
-          <li><button type="button" data-copy="anilunni@outlook.com"><span class="k">Email</span><span class="v">anilunni@outlook.com</span><span class="go">Copy</span></button></li>
-          <li><a href="tel:+918891534155"><span class="k">Call</span><span class="v">+91 88915 34155</span><span class="go">Dial ↗</span></a></li>
+        <p class="lede fx d2">ERP architecture, process design and integrations, so stock, money and people move through a business <b>without friction</b>.</p>
+        <ul class="reach fx d3">
+          <li><button type="button" class="primary" data-open><span class="n">A</span><span class="v">Start a conversation</span><span class="go">Open</span></button></li>
+          <li><button type="button" data-copy="anilunni@outlook.com"><span class="n">B</span><span class="v">anilunni@outlook.com</span><span class="go">Copy</span></button></li>
+          <li><a href="tel:+918891534155"><span class="n">C</span><span class="v">+91 88915 34155</span><span class="go">Call</span></a></li>
         </ul>
       </section>
 
-      <figure class="map" aria-label="Animated diagram of business systems connected through Anil">
-        <svg id="map" viewBox="0 0 640 520" role="img" aria-hidden="true"></svg>
-        <figcaption class="caption mono">
-          <span class="desc" id="map-desc">Hover a module</span>
-          <span>Routed <span id="routed">0</span></span>
+      <figure class="map fx d2" aria-label="Animated diagram of business systems connected through Anil">
+        <div class="map-head mono"><span>Fig. 01 — The operating system of a business</span><span class="hide-lg">Live</span></div>
+        <div class="map-stage" id="map-stage">
+          <svg id="map" viewBox="0 0 640 520" aria-hidden="true">
+            <defs>
+              <radialGradient id="halo"><stop offset="0" stop-color="#ff4f00" stop-opacity=".16"/><stop offset="1" stop-color="#ff4f00" stop-opacity="0"/></radialGradient>
+              <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+          </svg>
+        </div>
+        <figcaption class="map-foot mono">
+          <span class="desc-wrap"><span class="desc" id="map-desc"><b>Hover</b>any module to see the work behind it</span></span>
+          <span class="hide-lg">Transactions <span id="routed">0</span></span>
         </figcaption>
       </figure>
     </main>
 
-    <footer class="foot fx d3">
+    <footer class="foot fx d4">
       <ul class="facts mono">
         <li><b>200+</b> SOPs digitised</li>
         <li><b>40+</b> connectors</li>
         <li class="hide-md"><b>0</b> data lost</li>
       </ul>
       <ul class="social mono">
-        <li><a href="https://linkedin.com/in/anilunni" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://github.com/anil-unni" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://instagram.com/anilunni_" target="_blank" rel="noopener">Instagram</a></li>
-        <li class="hide-sm"><a href="https://twitter.com/anilunni123" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://linkedin.com/in/anilunni" target="_blank" rel="noopener" data-scramble>LinkedIn</a></li>
+        <li><a href="https://github.com/anil-unni" target="_blank" rel="noopener" data-scramble>GitHub</a></li>
+        <li><a href="https://instagram.com/anilunni_" target="_blank" rel="noopener" data-scramble>Instagram</a></li>
+        <li class="hide-sm"><a href="https://twitter.com/anilunni123" target="_blank" rel="noopener" data-scramble>X</a></li>
       </ul>
     </footer>
   </div>
@@ -76,13 +101,17 @@
   <div class="scrim" data-close></div>
   <aside class="sheet" id="contact" role="dialog" aria-modal="true" aria-labelledby="contact-title">
     <div class="sheet-head">
-      <span class="mono">Contact</span>
-      <button class="close" type="button" data-close>Close ✕</button>
+      <span class="mono">(02) Contact</span>
+      <button class="close" type="button" data-close>Close <span aria-hidden="true">✕</span></button>
     </div>
     <div class="sheet-body">
       <div>
         <h2 id="contact-title">Tell me what's <em>stuck.</em></h2>
         <p class="sub">A short note is plenty. I usually reply within 24 hours.</p>
+      </div>
+      <div class="direct">
+        <button type="button" data-copy="anilunni@outlook.com"><span class="mono">Email · copy</span><span class="v">anilunni@outlook.com</span></button>
+        <a href="tel:+918891534155"><span class="mono">Phone · call</span><span class="v">+91 88915 34155</span></a>
       </div>
       <form id="contact-form" class="form" novalidate>
         <div class="row2">
@@ -112,8 +141,10 @@
           <textarea id="message" name="message" placeholder="What are you working on, and where does it break?" required></textarea>
           <span class="err" aria-live="polite"></span>
         </div>
-        <button class="send" type="submit">Send message <span aria-hidden="true">→</span></button>
-        <p class="note">Opens your email app with the message ready. Or write directly to anilunni@outlook.com</p>
+        <button class="send" type="submit">Send message
+          <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <p class="note">Opens your email app with the message ready to send.</p>
       </form>
     </div>
   </aside>
