@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Anil Unni</title>
+  <meta name="description" content="Get in touch with Anil Unni about ERP, process design or integration projects." />
+  <link rel="canonical" href="https://anil-unni.github.io/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Anil Unni" />
+  <meta property="og:description" content="Tell me about the system you want to build or fix." />
+  <meta property="og:url" content="https://anil-unni.github.io/contact.html" />
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Primary">
+      <a class="brand" href="./" aria-label="Anil Unni — home"><span class="brand-mark">AU</span>Anil Unni</a>
+      <ul class="nav-links">
+        <li class="hide-sm"><a href="./#work">Work</a></li>
+        <li class="hide-sm"><a href="./#about">About</a></li>
+        <li><a class="cta" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap page-head">
+      <span class="status reveal"><span class="dot" aria-hidden="true"></span>Usually replies within 24 hours</span>
+      <h1 class="reveal" style="margin-top:28px">Let's talk about what you're building.</h1>
+      <p class="lede reveal">A new ERP rollout, a process that needs structure or systems that won't talk to each other: send a short note and I'll reply with next steps.</p>
+    </section>
+
+    <section class="wrap contact-grid">
+      <div class="reveal">
+        <ul class="panel channels">
+          <li class="channel">
+            <div>
+              <div class="k">Email</div>
+              <a class="v" href="mailto:anilunni@outlook.com">anilunni@outlook.com</a>
+            </div>
+            <button class="icon-btn" type="button" data-copy="anilunni@outlook.com">Copy</button>
+          </li>
+          <li class="channel">
+            <div>
+              <div class="k">Phone / WhatsApp</div>
+              <a class="v" href="tel:+918891534155">+91 88915 34155</a>
+            </div>
+            <button class="icon-btn" type="button" data-copy="+91 88915 34155">Copy</button>
+          </li>
+          <li class="channel">
+            <div>
+              <div class="k">LinkedIn</div>
+              <a class="v" href="https://linkedin.com/in/anilunni" target="_blank" rel="noopener">in/anilunni</a>
+            </div>
+            <span class="mono">↗</span>
+          </li>
+          <li class="channel">
+            <div>
+              <div class="k">GitHub</div>
+              <a class="v" href="https://github.com/anil-unni" target="_blank" rel="noopener">anil-unni</a>
+            </div>
+            <span class="mono">↗</span>
+          </li>
+        </ul>
+
+        <div class="meta">
+          <div>
+            <div class="mono">Based in</div>
+            <div class="v">Mumbai, India</div>
+          </div>
+          <div>
+            <div class="mono">Local time</div>
+            <div class="v" data-clock>IST</div>
+          </div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="panel form reveal" novalidate>
+        <h2>Send a message</h2>
+        <p class="hint">Opens in your email app with everything filled in.</p>
+
+        <div class="row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+            <span class="err" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <span class="err" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="company">Company <span class="mono">(optional)</span></label>
+            <input id="company" name="company" type="text" autocomplete="organization" />
+          </div>
+          <div class="field">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option>ERP project</option>
+              <option>Process &amp; SOP design</option>
+              <option>Integration / automation</option>
+              <option>Consulting</option>
+              <option>Something else</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="What are you working on, and where are you stuck?" required></textarea>
+          <span class="err" aria-live="polite"></span>
+        </div>
+
+        <div class="form-foot">
+          <span class="note">Prefer direct? <a href="mailto:anilunni@outlook.com" style="text-decoration:underline">Email me</a>.</span>
+          <button class="btn btn-primary" type="submit">Send message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <span class="mono">© <span data-year>2026</span> Anil Unni</span>
+      <ul class="socials">
+        <li><a href="https://github.com/anil-unni" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/anilunni" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://instagram.com/anilunni_" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://twitter.com/anilunni123" target="_blank" rel="noopener">X</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
