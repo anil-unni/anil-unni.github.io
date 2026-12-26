@@ -1,0 +1,11 @@
+{
+  "name": "anil-unni-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node test/dev.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": { "obscenity": "0.4.6" }
+}

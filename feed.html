@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Feed — Anil Unni</title>
+  <meta name="description" content="Short updates from Anil Unni. Leave a note, reply or say hello." />
+  <link rel="canonical" href="https://anilunni.is-a.dev/feed.html" />
+  <meta name="theme-color" content="#efebe4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)" />
+  <script>if(location.hostname==="anil-unni.github.io")location.replace("https://anilunni.is-a.dev/feed.html");</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="assets/feed.css" />
+</head>
+<body class="feed">
+  <header class="feed-bar">
+    <a class="name" href="./"><span class="mk" aria-hidden="true"></span>Anil Unni</a>
+    <a class="mono" href="./">← Home</a>
+  </header>
+
+  <main class="feed-main">
+    <section class="intro">
+      <h1>The <em>feed.</em></h1>
+      <p>Short updates from me, and a place for you to leave a note, ask something or say hello.</p>
+    </section>
+
+    <form class="composer" id="composer" novalidate>
+      <label class="sr" for="c-name">Your name</label>
+      <input id="c-name" name="name" maxlength="30" autocomplete="nickname" placeholder="Your name" required />
+      <label class="sr" for="c-text">Your message</label>
+      <textarea id="c-text" name="text" rows="2" placeholder="What's on your mind?" required></textarea>
+      <div class="composer-foot">
+        <span class="mono count" aria-hidden="true">280</span>
+        <button class="post-btn" type="submit">Post</button>
+      </div>
+      <p class="form-err" role="alert"></p>
+    </form>
+    <p class="house">Posts are public. Abusive language and links are blocked.</p>
+
+    <button class="fresh mono" id="fresh" type="button" hidden>Show new posts</button>
+
+    <article class="post pinned">
+      <span class="avatar me" aria-hidden="true">AU</span>
+      <div class="post-body">
+        <p class="who"><b>Anil Unni</b><span class="badge mono">Pinned</span></p>
+        <p class="text">I'm building MomentThings: digital invitations for weddings, birthdays and housewarmings, shared as a link, with RSVPs in one list.</p>
+        <a class="card" href="https://www.momentthings.in/" target="_blank" rel="noopener"><b>MomentThings</b><span class="mono">momentthings.in ↗</span></a>
+      </div>
+    </article>
+
+    <div id="posts" aria-busy="true"></div>
+    <p class="state" id="state" role="status">Loading posts…</p>
+    <button class="more mono" id="more" type="button" hidden>Load older posts</button>
+  </main>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="state">Turn on JavaScript to read and write posts.</p></noscript>
+  <script src="assets/feed.js" defer></script>
+</body>
+</html>

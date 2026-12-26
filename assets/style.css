@@ -205,6 +205,7 @@ h1 .ghost { color: var(--ink-3); }
 .facts b { color: var(--ink); font-weight: 500; }
 .social { display: flex; gap: clamp(12px, 2vw, 26px); list-style: none; }
 .social a { transition: color .25s; }
+.social .feed-link { color: var(--signal); }
 .social a:hover { color: var(--signal); }
 
 /* ---------- Sheet ---------- */
