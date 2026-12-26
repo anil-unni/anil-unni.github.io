@@ -147,6 +147,7 @@ h1 .ghost { color: var(--ink-3); }
 }
 .reach .n { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); }
 .reach .v { font-size: 15.5px; transition: transform .6s var(--ease), color .3s; }
+.reach .v small { margin-left: 6px; font-size: 13px; color: var(--ink-2); }
 .reach .go { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); transition: color .3s; }
 .reach a::after, .reach button::after {
   content: ""; position: absolute; left: 0; bottom: -1px; height: 1px; width: 100%;
@@ -282,7 +283,7 @@ body.open .sheet-body > *:nth-child(3) { transition-delay: .55s; }
 @media (max-width: 1100px) { .hide-lg { display: none !important; } }
 @media (max-width: 900px) {
   .main { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) auto; align-content: center; gap: 6px; }
-  .map { order: -1; max-height: 34vh; height: 34vh; grid-template-rows: 1fr; }
+  .map { order: -1; max-height: 34vh; height: 100%; grid-template-rows: 1fr; }
   .map-head, .map-foot { display: none; }
   .copy { gap: clamp(12px, 2vh, 20px); }
   h1 { font-size: clamp(2.8rem, min(13vw, 9vh), 5.5rem); }
